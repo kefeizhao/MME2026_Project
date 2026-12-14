@@ -27,7 +27,7 @@ server.static.d2003.clustering <- function() {
   # we start with clustering
   set.seed(65542134)
   # (ours) the number of k-means starts is read from local_opts$clustering$nstart (default 10,000, the
-  # authors' value) so that inst/main_test.R can run this step quickly
+  # authors' value) so that inst/main_dry.R can run this step quickly
   nstart = if (is.null(local_opts$clustering$nstart)) 10000 else local_opts$clustering$nstart
   ms    = grouping.getMeasures(sim,"ecdf",Nw=20,y_var = "y1")
   grps  = grouping.classify.once(ms,k = 10,nstart = nstart,iter.max = 200,step=100)

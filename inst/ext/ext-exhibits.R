@@ -153,12 +153,11 @@ xh.table05 <- function() {
   d = rbind(xh.row(c0$truth, k, row = "Truth"), xh.row(c0$full, k, row = "Full settings"),
             xh.row(c0$reduced, k, row = "Monte Carlo settings"))
   xh.table("table-05", "Table 5. Full against Monte Carlo EM settings on the same default panel (x100)", d, 2, labels = c(row = ""),
-           notes = sprintf(paste("Full settings: %i EM starts, best %i kept, up to %i iterations (%.0f minutes). Monte Carlo settings: %i starts, best %i kept, %i iterations (%.1f minutes).",
+           notes = sprintf(paste("Full settings: %i EM starts, best %i kept, up to %i iterations. Monte Carlo settings: %i starts, best %i kept, %i iterations.",
                                  "Both fits use the same simulated panel; mover log likelihood %.1f (full) and %.1f (Monte Carlo)."),
                            as.integer(ct$est_rep), as.integer(ct$est_nbest), as.integer(ct$maxiter),
-                           as.numeric(fx$time.taken, units = "mins"),
                            as.integer(c0$settings$est_rep), as.integer(c0$settings$est_nbest), as.integer(c0$settings$maxiter),
-                           c0$minutes_reduced, c0$lik_full, c0$lik_reduced))
+                           c0$lik_full, c0$lik_reduced))
 }
 
 # ---- Section 3.3.1: E1 ---------------------------------------------------------------------------------

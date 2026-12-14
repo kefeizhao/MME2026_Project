@@ -1,6 +1,6 @@
 # This is a copy of inst/main.R that runs every step with very few iterations and starts, as the
 # authors' inst/main_dry.R does: it checks that all the steps chain correctly and that the tables and
-# figures are written, in about an hour. Its numbers are NOT those of the report. Results go to
+# figures are written. Its numbers are NOT those of the report. Results go to
 # ./tmp-dry, so they never mix with those of inst/main.R.
 #
 #   Rscript inst/main_dry.R

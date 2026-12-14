@@ -73,7 +73,7 @@ Figure 1 is reproduced from BLM (2019), Figure 2, and Table 8 lists the DGP swit
 | Full settings | 59.53 | 2.57 | 11.72 | 26.18 | 47.34 | 1.10 | 0.48 | 16.38 |
 | Monte Carlo settings | 61.39 | 2.37 | 11.20 | 25.04 | 46.44 | 0.88 | 0.51 | 16.14 |
 
-*Notes:* Full settings: 50 EM starts, best 10 kept, up to 2000 iterations (61 minutes). Monte Carlo settings: 10 starts, best 5 kept, 500 iterations (6.3 minutes). Both fits use the same simulated panel; mover log likelihood 1879.9 (full) and 1879.5 (Monte Carlo).
+*Notes:* Full settings: 50 EM starts, best 10 kept, up to 2000 iterations. Monte Carlo settings: 10 starts, best 5 kept, 500 iterations. Both fits use the same simulated panel; mover log likelihood 1879.9 (full) and 1879.5 (Monte Carlo).
 
 ### Table 6. E1: AKM, plain and bias-corrected, on panels with a known truth (x100)
 

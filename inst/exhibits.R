@@ -1,5 +1,5 @@
 # Builds every table and figure of the report from the stored results in ./results, without running
-# any estimation (it takes a few seconds). Run it from the root of the package:
+# any estimation. Run it from the root of the package:
 #
 #   Rscript inst/exhibits.R
 #

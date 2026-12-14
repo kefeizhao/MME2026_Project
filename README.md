@@ -26,9 +26,9 @@ From the root of the downloaded folder (the one with `DESCRIPTION`; in R, `setwd
 
 ```r
 source("inst/install.R")    # once: the dependencies and this package
-source("inst/exhibits.R")   # a few seconds: the report's tables and figures, from the stored results
-source("inst/main_dry.R")   # about an hour: every step with tiny settings, to check that the code runs
-source("inst/main.R")       # about 48 hours: every result from scratch
+source("inst/exhibits.R")   # the report's tables and figures, from the stored results
+source("inst/main_dry.R")   # every step with tiny settings, to check that the code runs
+source("inst/main.R")       # every result from scratch
 ```
 
 The same scripts can be run from a terminal, e.g. `Rscript inst/main.R`. Every step of `main.R` saves its result and is skipped if the result is already there, so a stopped run resumes where it left off.

@@ -8,8 +8,7 @@ require(mme2026)
 #
 # Every step saves its result in local_opts$wdir and skips it if it is already there, so a stopped
 # run resumes where it left off. The last step writes the report's tables and figures to
-# <wdir>/exhibits. With the settings below the run takes about 48 hours (see README.md);
-# inst/main_dry.R runs the same steps with tiny settings in about an hour, as a check.
+# <wdir>/exhibits. inst/main_dry.R runs the same steps with tiny settings, as a check.
 
 # ===== setup the parameters (as the authors' inst/main.R) ===== #
 local_opts = list()
