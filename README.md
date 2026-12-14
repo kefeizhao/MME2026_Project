@@ -10,7 +10,7 @@ This repository holds the code and the stored results behind every table and fig
 
 One command downloads the whole package (code and stored results, about 6 MB):
 
-```
+```console
 git clone https://github.com/kefeizhao/MME2026_Project.git
 ```
 
@@ -93,26 +93,6 @@ The paper's own results use Swedish administrative data, which cannot be shared.
 - Our run used current CRAN versions, among them Matrix 1.7-5, data.table 1.18.6.1, ggplot2 4.0.3, FactoClass 1.2.9, igraph 2.3.4, lpSolve 5.6.23, quadprog 1.5-8 and coneproj 1.23.
 - Memory: each EM worker process takes about 420 MB. `main.R` uses `detectCores()` workers; lower `local_opts$cpu_count` if memory is short.
 
-## Computing time
-
-Times of our run, on a Windows machine with 16 logical cores and 16 GB of RAM:
-
-| Step | Exhibits | Worker processes | Time |
-| --- | --- | --- | --- |
-| `server.static.d2003.clustering()`, `server.static.d2003.clustering.stats()` | Table 1 | 1 | under 1 minute |
-| `server.static.mixture.d2003.estimate()` | Tables 2, 5 | 4 | 61 minutes |
-| `server.ext.setup()` | Tables 2–4 | 1 | under 1 minute |
-| `server.ext.calibrate()` | Tables 2, 5 | 5 | 6 minutes |
-| `server.ext.e1()` | Tables 3, 4, 6, 7 | 5 | 46 minutes |
-| `server.ext.e2a()` | Table 9, Figure 2 | 5 | 62 minutes |
-| `server.ext.e2b()` | Table 10 | 1 | 3.7 hours |
-| `server.ext.e2c()` | Table 11 | 1 | 1.6 hours |
-| `server.ext.e3()` | Tables 12–14, Figure 3 | 5 | 36 hours |
-| `server.ext.e4()` | Table 15 | 1 | 3.5 hours |
-| `report.exhibits()` | all | 1 | seconds |
-
-In all, about 48 hours. The extensions use the Monte Carlo EM settings of the report (10 starts, best 5 kept, 500 iterations); at the authors' settings (`local_opts$ext$em = local_opts$estimation.mixture`) each fit takes about an hour.
-
 ## Random numbers
 
 The steps keep the seeds the authors set for the k-means classes and the full fit, and every Monte Carlo panel is drawn with a seed derived from its data-generating process, design and replication (`ext.seed()` in `inst/ext/ext-run.R`), so the simulated panels are the same in every run. As in the authors' code, the starting values of the EM algorithm are drawn in the parallel worker processes.
@@ -141,7 +121,3 @@ The functions in `R/` and `inst/server/` are those of the authors' replication p
 - Bonhomme, S., T. Lamadon and E. Manresa (2019). "A Distributional Framework for Matched Employer Employee Data." *Econometrica* 87(3): 699–739. Replication package: [github.com/tlamadon/blm-replicate](https://github.com/tlamadon/blm-replicate).
 - Bonhomme, S., T. Lamadon and E. Manresa (2022). "Discretizing Unobserved Heterogeneity." *Econometrica* 90(2): 625–643.
 - Andrews, M. J., L. Gill, T. Schank and R. Upward (2008). "High Wage Workers and Low Wage Firms: Negative Assortative Matching or Limited Mobility Bias?" *Journal of the Royal Statistical Society: Series A* 171(3): 673–697.
-
-## License
-
-MIT, as the authors' package.
