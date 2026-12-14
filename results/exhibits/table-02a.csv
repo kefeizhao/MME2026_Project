@@ -1,0 +1,7 @@
+row,var_alpha,var_psi,cov2,resid,corr,r2_add,r2_sat
+"Paper, Table II",60.03,2.56,12.17,25.24,49.13,74.8,75.8
+(s.e.),0.85,0.16,0.39,0.59,0.86,,
+"Truth, Swedish mix",60.13,2.54,12.09,25.24,48.87,74.76,75.68
+"Truth, default panel",59.78,2.55,11.51,26.16,46.55,73.84,74.9
+"Estimate, exact formulas",59.53,2.57,11.72,26.18,47.34,73.82,74.92
+"Estimate, package sim.",59.34,2.58,11.74,26.35,47.47,,

@@ -1,0 +1,38 @@
+Package: mme2026
+Type: Package
+Title: Replication Package for "The Static Model of BLM (2019): A Replication and Monte Carlo Extensions"
+Version: 1.0.0
+Authors@R: c(
+    person("Yijiajun", "Zhang", role = "aut"),
+    person("Kefei", "Zhao", role = c("aut", "cre"), email = "300390665+kefeizhao@users.noreply.github.com"),
+    person("Stephane", "Bonhomme", role = "ctb", comment = "author of the original blmrep package"),
+    person("Thibaut", "Lamadon", role = "ctb", comment = "author of the original blmrep package"),
+    person("Elena", "Manresa", role = "ctb", comment = "author of the original blmrep package"))
+Description: Code and stored results behind the report "The Static Model of BLM (2019):
+    A Replication and Monte Carlo Extensions" (Microeconometrics, CEMFI, 2026-2027). The R functions
+    are those of the replication package of Bonhomme, Lamadon and Manresa (2019), restricted to the
+    static model and patched to run on current R; inst/ holds the replication scripts, the Monte Carlo
+    extensions and the code that builds the report's tables and figures.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.3.0),
+    Matrix,
+    SparseM,
+    gtools,
+    ggplot2,
+    data.table,
+    FactoClass,
+    SDMTools,
+    lpSolve,
+    reshape2,
+    stringr,
+    quadprog,
+    coneproj,
+    futile.logger,
+    parallel,
+    plyr,
+    moments,
+    RcppSimpleTensor
+Imports:
+    igraph

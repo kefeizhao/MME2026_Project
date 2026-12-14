@@ -1,0 +1,11 @@
+dgp,L,var_alpha,var_psi,resid,corr,heldout
+Discrete (tau_w=0),,59.78,2.55,26.16,46.55,
+Discrete (tau_w=0),3,14.48,12.6,61.65,41.74,-0.178
+Discrete (tau_w=0),6,58.92,2.63,26.99,46,-0.015
+Discrete (tau_w=0),9,58.24,2.63,27.37,47.48,0.056
+Continuous (tau_w=1),,59.6,2.54,26.69,45.36,
+Continuous (tau_w=1),3,42.03,5.95,38.94,41.36,-0.312
+Continuous (tau_w=1),6,58.42,2.64,27.85,44.69,-0.16
+Continuous (tau_w=1),9,59.08,3.07,26.54,41.96,-0.167
+"Paper, Table III",3,13.5,13.4,60.8,45.4,
+"Paper, Table III",9,53.3,3.5,30.1,48.2,

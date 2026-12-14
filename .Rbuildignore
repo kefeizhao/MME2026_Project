@@ -1,0 +1,6 @@
+^results$
+^tmp$
+^tmp-dry$
+^\.tensor$
+^Rplots\.pdf$
+^\.gitignore$

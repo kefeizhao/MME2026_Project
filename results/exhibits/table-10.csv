@@ -1,0 +1,12 @@
+shape,design,estimator,var_alpha,var_psi,resid,corr
+Skewed,D0,Truth,59.78,2.55,26.16,46.55
+Skewed,D0,"Normal, L=6",55.01,3.32,29.69,44.32
+Skewed,D0,"Normal, L=7",56.83,3.16,28.11,44.43
+Skewed,D0,"Mixture of mixtures, L=6",59.12,2.52,27.06,46.25
+Skewed,D3,Truth,60.13,2.54,25.24,48.87
+Skewed,D3,"Normal, L=6",60.17,2.49,25.24,49.4
+Skewed,D3,"Mixture of mixtures, L=6",60.12,2.5,25.03,50.42
+t5,D0,"Normal, L=6",59.91,2.58,25.57,48.02
+t5,D0,"Mixture of mixtures, L=6",60.67,2.45,25.22,47.8
+t5,D3,"Normal, L=6",59.41,2.77,24.82,50.65
+t5,D3,"Mixture of mixtures, L=6",61.64,2.31,23.58,52.31

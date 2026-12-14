@@ -1,0 +1,6 @@
+# stored results and model files are binary
+*.rds binary
+*.dat binary
+*.rkiv binary
+*.png binary
+*.pdf binary

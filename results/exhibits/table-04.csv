@@ -1,0 +1,5 @@
+design,firm_sizes,stayers,movers,firms,stayers_per_firm,mover_spells_per_firm,mover_share
+D0,Package default,58018,19557,1156,50.2,33.84,25.2
+D2,"Small, equal",58018,19557,4229,13.7,9.25,25.2
+D3,"Swedish, log-normal",580180,19557,42368,13.7,0.92,3.3
+D3u,"Swedish, equal",580180,19557,42344,13.7,0.92,3.3

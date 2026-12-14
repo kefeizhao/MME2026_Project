@@ -1,0 +1,6 @@
+row,realloc_mean,realloc_med,realloc_q10,realloc_q90,realloc_var
+"Paper, Table II",0.5,0.58,2.6,-1.24,-1.12
+(s.e.),0.1,0.11,0.19,0.31,0.11
+"Truth, Swedish mix",0.54,0.58,2.67,-1.21,-1.15
+"Truth, default panel",0.5,0.52,2.47,-1.16,-1.12
+"Estimate, exact formulas",0.48,0.56,2.56,-1.46,-1.02

@@ -1,0 +1,11 @@
+# outputs of inst/main.R and inst/main_dry.R (the stored results are in results/)
+tmp/
+tmp-dry/
+# C++ cache of RcppSimpleTensor (Shimer-Smith step) and plots of Rscript runs
+.tensor/
+Rplots.pdf
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.log

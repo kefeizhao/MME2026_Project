@@ -1,0 +1,9 @@
+dgp,design,true_K,rule_K,heldout_K
+"Discrete, merged classes",D0,5,5,
+"Discrete, merged classes",D2,5,4,
+Discrete,D0,10,10,10
+Discrete,D2,10,5,10
+Continuous,D0,,9,5
+Continuous,D2,,5,5
+Continuous + eta,D0,,10,3
+Continuous + eta,D2,,5,10

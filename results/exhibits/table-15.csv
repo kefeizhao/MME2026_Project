@@ -1,0 +1,11 @@
+pi,design,estimator,var_alpha,var_psi,corr,r2_gap,dest_wrong
+,"",Truth,59.78,2.55,46.55,1.06,
+0.1,D0,Period-1 classes (baseline),61.17,2.24,46.81,1.42,17
+0.1,D0,Period-specific classes,59.33,2.54,47.72,1.58,18.8
+0.1,D2,Period-1 classes (baseline),59.87,2.16,47.23,0.91,55.7
+0.1,D2,Period-specific classes,60.9,2.16,47.56,0.9,56.7
+0.3,D0,Period-1 classes (baseline),61.31,2.39,44.99,1.06,34.3
+0.3,D0,Period-specific classes,61.41,2.31,44.25,0.94,31.3
+0.3,D2,Period-1 classes (baseline),60.5,1.97,51.01,0.7,52.6
+0.3,D2,Period-specific classes,62.15,1.86,49.5,0.68,50.2
+0.3,D2,True period-specific classes,61.38,2.33,46.15,0.93,
